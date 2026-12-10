@@ -1,0 +1,59 @@
+body {
+font-family:Arial, sans-serif;
+background-color:#ffffff;
+}
+
+h1 {
+color:#27F5EE;
+}
+
+.banner {
+    width: 100%;
+    height:auto;
+}
+
+.navbar {
+    display: flex;
+    background-color: #00bcc9;
+}
+
+.navbar a {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+}
+
+.icon {
+    display: none;
+}
+
+@media screen and (max-width: 768px) {
+    .navbar {
+        display: block;
+    }
+
+    .navbar a:not(.icon) {
+        display: none;
+    }
+
+    .navbar.responsive a {
+        display: block;
+        width: 100%;
+    }
+
+    .navbar .icon {
+        display: block;
+    }
+}
+.navbar a {
+    transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+    background-color: #27F5EE;
+    color: #000;
+    transform: translateY(-2px);
+}
